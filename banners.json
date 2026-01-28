@@ -1,0 +1,35 @@
+{
+  "banners": [
+    {
+      "id": "welcome-2026",
+      "active": true,
+      "text": "Welcome to edTimber – Your trusted partner in timber trading!",
+      "link": "/marketplace",
+      "linkText": "Explore Marketplace",
+      "backgroundColor": "#1a4d2e",
+      "textColor": "#ffffff",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "priority": 1
+    },
+    {
+      "id": "spring-sale-2026",
+      "active": false,
+      "text": "🌲 Spring Sale – Get competitive rates on construction timber!",
+      "link": "/marketplace?category=construction",
+      "linkText": "Shop Now",
+      "backgroundColor": "#2d5a3d",
+      "textColor": "#ffffff",
+      "startDate": "2026-03-01",
+      "endDate": "2026-03-31",
+      "priority": 10
+    }
+  ],
+  "settings": {
+    "position": "top",
+    "allowDismiss": true,
+    "dismissDuration": 24,
+    "showOnPages": ["*"],
+    "hideOnPages": ["/login", "/register"]
+  }
+}
